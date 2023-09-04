@@ -4,7 +4,7 @@ Welcome to the Rede_Neural_MLP!
 
 ### All Microservices Offered by Middleware That are Accessible through REST APIs
 
-![System Architecture](https://github.com/RT-DSP/SHArM/blob/main/Architecture%20Model.png)
+![System Architecture](https://github.com/ruan-math/Rede_Neural_MLP/blob/main/cloud.jpg)
 
 [Documentation link](https://github.com/RT-DSP/SHArM/blob/main/Middleware_REST_API_Normative_Document.pdf)
 
